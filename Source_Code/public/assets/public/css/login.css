@@ -1,0 +1,118 @@
+body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #03063a;
+      color: #fff;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #f7f3f1;
+      padding: 10px 30px;
+    }
+    header img{
+        border-radius:49px; ;
+    }
+    header p{
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 20px;
+      color: #000;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    header a {
+      background: #d9003c;
+      color: white;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 6px;
+      font-weight: bold;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    header a:hover {
+      background: #b80033;
+    }
+
+    .auth-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 85vh;
+    }
+
+    .auth-form {
+      background-color: #0d0b0f;
+      padding: 35px 45px;
+      border-radius: 15px;
+      box-shadow: 0 0 25px rgba(255, 0, 80, 0.5);
+      width: 380px;
+      text-align: center;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .auth-form h2 {
+      color: white;
+      margin-bottom: 25px;
+      font-size: 26px;
+      border-bottom: 2px solid #d9003c;
+      display: inline-block;
+      padding-bottom: 5px;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .auth-form label {
+      display: block;
+      text-align: left;
+      margin: 10px 0 5px;
+      color: #ccc;
+      font-size: 15px;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .auth-form input, 
+    .auth-form select {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      border: none;
+      font-size: 15px;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .auth-form button {
+      background: #d9003c;
+      color: #fff;
+      border: none;
+      width: 100%;
+      padding: 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    .auth-form button:hover {
+      background: #b80033;
+    }
+
+    .auth-form p {
+      margin-top: 10px;
+      color: #ccc;
+    }
+
+    .auth-form a {
+      color: #d9003c;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .auth-form a:hover {
+      text-decoration: underline;
+    }

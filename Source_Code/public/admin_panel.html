@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EventEase | Admin Dashboard</title>
+  <link rel="stylesheet" href="assets/public/css/admin_panel.css">
+</head>
+
+<body onload="checkAdminAuth()">
+  <div class="logo">
+    <img src="assets/public/images/logo.png" alt="EVENTEASE">
+    <div class="des">
+      <p class="name">EVENTEASE</p>
+      <p class="tagline">Admin Management Hub</p>
+    </div>
+    <button onclick="logout()">Logout</button>
+  </div>
+
+  <div class="admin-header">EventEase — Admin Dashboard</div>
+
+  <div class="admin-container">
+
+    <!-- Manage Events -->
+    <h2>Manage Events (Approve / Remove)</h2>
+    <table id="pendingEventsTable">
+      <thead>
+        <tr>
+          <th>Image</th>
+          <th>Event Name</th>
+          <th>Category</th>
+          <th>City</th>
+          <th>Date</th>
+          <th>Price</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody><tr><td colspan="8">Loading events...</td></tr></tbody>
+    </table>
+
+    <!-- Add New Event -->
+    <h2>Add New Event (Official)</h2>
+    <form id="adminAddEventForm" class="add-form">
+      <input type="text" id="eventTitle" placeholder="Event Name" required>
+      <select id="eventCategory" required>
+        <option value="">Select Category</option>
+        <option value="Standup">Standup</option>
+        <option value="Magic">Magic</option>
+        <option value="Comedy">Comedy</option>
+        <option value="Concert">Concert</option>
+        <option value="Sports">Sports</option>
+      </select>
+      <input type="text" id="eventCity" placeholder="City" required>
+      <input type="date" id="eventDate" required>
+      <input type="number" id="eventPrice" placeholder="Price ₹" required>
+      <input type="file" id="eventImage" accept="image/*" required>
+      <button type="submit">Add Event</button>
+    </form>
+
+    <!-- Active Users -->
+    <h2>Active Users</h2>
+    <table id="userTable">
+      <thead>
+        <tr>
+          <th>User ID</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Role</th>
+        </tr>
+      </thead>
+      <tbody><tr><td colspan="4">Loading users...</td></tr></tbody>
+    </table>
+
+    <!-- Active Organizers -->
+    <h2>Active Organizers</h2>
+    <table id="organizerTable">
+      <thead>
+        <tr>
+          <th>Organizer ID</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody><tr><td colspan="4">Loading organizers...</td></tr></tbody>
+    </table>
+
+  </div>
+
+  <script src="assets/public/js/admin_panel.js"></script>
+</body>
+</html>

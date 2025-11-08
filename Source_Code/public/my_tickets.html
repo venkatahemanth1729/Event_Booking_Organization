@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Tickets | EventEase</title>
+  <link rel="stylesheet" href="assets/public/css/my_tickets.css">
+</head>
+
+<body onload="checkUserAuth(); loadMyTickets()">
+  <header>
+    <div style="display:flex;align-items:center;gap:10px;">
+      <img src="assets/public/images/logo.png" alt="EventEase Logo" width="60" height="60">
+      <div>
+        <p style="margin:0;font-weight:bold;font-size:20px;color:#000;">EVENTEASE</p>
+        <p style="margin:0;font-size:14px;color:#555;">Your Booked Tickets</p>
+      </div>
+    </div calss="but">
+    <a href="index.html">Back to Home</a>
+  </header>
+
+  <main>
+    <h2>My Tickets</h2>
+    <div id="ticketsContainer" class="ticket-grid">
+      <p>Loading your tickets...</p>
+    </div>
+  </main>
+
+  <script src="assets/public/js/my_tickets.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login | EventEase</title>
+  <link rel="stylesheet" href="assets/public/css/login.css">
+</head>
+
+<body>
+  <header>
+    <div style="display:flex;align-items:center;gap:10px;">
+      <img src="assets/public/images/logo.png" alt="EventEase Logo" width="60" height="60">
+      <div>
+        <p style="margin:0;font-weight:bold;font-size:20px;color:#000;">EVENTEASE</p>
+        <p style="margin:0;font-size:14px;color:#555;">Log in to book events</p>
+      </div>
+    </div>
+    <a href="index.html">Back to Home</a>
+  </header>
+
+  <main class="auth-container">
+    <form id="loginForm" class="auth-form">
+      <h2>Login</h2>
+      <label>Email</label>
+      <input type="email" id="email" placeholder="Enter your email" required>
+
+      <label>Password</label>
+      <input type="password" id="password" placeholder="Enter password" required>
+
+      <label>Role</label>
+      <select id="role" required>
+        <option value="user">User</option>
+        <option value="organizer">Organizer</option>
+        <option value="admin">Admin</option>
+      </select>
+
+      <button type="submit">Login</button>
+      <p class="error" id="errorMsg"></p>
+      <p>Don't have an account? <a href="register.html">Register</a></p>
+    </form>
+  </main>
+
+  <script src="assets/public/js/login.js"></script>
+    
+  </script>
+</body>
+</html>

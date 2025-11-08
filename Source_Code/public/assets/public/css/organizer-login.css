@@ -1,0 +1,92 @@
+body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #05083d;
+      color: white;
+    }
+.logo {
+      display: flex;
+      align-items: center;
+      background: #f5f3f3;
+      padding: 15px 25px;
+    }
+    .logo img {
+      width: 80px;
+      height: 80px;
+    }
+    .logo .des {
+      margin-left: 10px;
+    }
+    .logo .name {
+      font-size: 26px;
+      font-weight: bold;
+      color: #111;
+      margin: 0;
+    }
+    .logo .tagline {
+      font-size: 13px;
+      color: #777;
+      margin: 0;
+    }
+
+    .back-btn {
+      margin-left: auto;
+      background: #d50032;
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .logo .tagline {
+      font-size: 13px;
+      color: #777;
+      margin: 0;
+    }
+
+    /* Login Box */
+    .login-box {
+      width: 380px;
+      margin: 100px auto;
+      background: #0a0a0a;
+      border-radius: 20px;
+      box-shadow: 0px 0px 30px rgba(213, 0, 50, 0.4);
+      text-align: center;
+      padding: 40px 30px;
+    }
+    .login-box h2 {
+      margin-bottom: 30px;
+      font-size: 26px;
+      color: white;
+    }
+    .login-box input {
+      width: 90%;
+      padding: 12px;
+      margin: 10px 0;
+      border-radius: 10px;
+      border: none;
+      outline: none;
+      font-size: 16px;
+    }
+    .login-box button {
+      background: #d50032;
+      color: white;
+      font-size: 17px;
+      border: none;
+      border-radius: 10px;
+      width: 95%;
+      padding: 12px;
+      cursor: pointer;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    .login-box button:hover {
+      background: #b00029;
+    }
+    .error {
+      color: red;
+      font-size: 14px;
+      margin-top: 10px;
+    }

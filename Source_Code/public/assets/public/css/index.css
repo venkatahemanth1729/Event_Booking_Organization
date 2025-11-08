@@ -1,0 +1,305 @@
+body {
+  font-family: Georgia, serif;
+  margin: 0;
+  background-color: #0b0c33;
+  color: #111;
+}
+
+/* Global font set to Arial */
+html, body { font-family: Arial, Helvetica, sans-serif; }
+header {
+  background: #f8f6f5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 20px;
+}
+header img { width: 60px; height: 60px;border: 2px solid crimson;border-radius: 50%; }
+header h1 { margin: 0; font-size: 1.6rem; color: #000;font-family: Arial, Helvetica, sans-serif; }
+header p { margin: 0; color: #555; font-size: 0.9rem;font-family: Arial, Helvetica, sans-serif; }
+
+/* ---------- NAVBAR ---------- */
+.navbar {
+  display: flex;
+  background: #0b0c33;
+  padding: 10px;
+  align-items: center;
+}
+.menu-icon {
+  background: #fff;
+  border: none;
+  font-size: 36px;
+  cursor: pointer;
+  margin-right: 12px;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+.search-box {
+  flex: 1;
+  padding: 12px 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 18px;
+  margin: 0 12px;
+}
+.city-dropdown {
+  padding: 10px 12px;
+  font-size: 18px;
+  margin: 0 12px;
+  border-radius: 6px;
+  border: none;
+}
+.Signin-btn{
+  margin-left: 10px;
+  background-color: crimson;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 20px;
+  cursor: pointer;
+}
+
+/* ---------- SIDEMENU ---------- */
+.side-menu {
+  position: fixed;
+  top: 0; 
+  left: -360px;
+  width: 320px;
+  height: 100%;
+  background: #111;
+  color: #fff;
+  transition: 0.3s;
+  padding-top: 80px;
+  z-index: 1000;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.3);
+}
+.side-menu.open { 
+  left: 0; 
+}
+.side-menu a {
+  display: block;
+  padding: 18px 28px; /* larger row height */
+  color: #fff;
+  text-decoration: none;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px; /* larger readable font */
+  line-height: 1.6;
+  font-weight: 600;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  transition: background 0.18s, transform 0.12s;
+}
+.side-menu a:hover { 
+  background: rgba(209,16,42,0.12);
+  transform: translateX(4px);
+}
+.side-menu .close-btn {
+  position: absolute;
+  top: 10px; 
+  right: 15px;
+  font-size: 22px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: white;
+  padding: 5px;
+}
+
+/* Overlay when menu is open */
+.menu-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  z-index: 999;
+  display: none;
+}
+.menu-overlay.active {
+  display: block;
+}
+
+/* ---------- MAIN PANEL ---------- */
+main {
+  background: rgb(54, 50, 50);
+  margin: 20px;
+  padding: 20px;
+  border-radius: 10px;
+}
+section {
+  background: #f3f3f6;
+  margin-bottom: 30px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+h2 {
+  border-bottom: 4px solid crimson;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+  color:rgb(17, 17, 17);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ---------- EVENTS GRID - MODIFIED FOR 3-IN-A-ROW ---------- */
+.events-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    background-color: #f8f8f9;
+}
+
+.event-card {
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(13,13,26,0.08);
+  cursor: pointer;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+  display: flex;
+  flex-direction: column;
+}
+.event-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(13,13,26,0.12);
+}
+.event-card img {
+  width: 100%;
+  /* larger image to fill more of the card */
+  height: 320px;
+  object-fit: cover;
+  display: block;
+  background-color: #f3f3f3;
+}
+.event-info {
+  padding: 16px 18px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.event-info h3 {
+  margin: 0;
+  font-size: 1.15rem;
+  color: #111;
+  font-weight: 700;
+}
+.event-info p {
+  margin: 0;
+  color: #555;
+  font-size: 0.98rem;
+}
+.event-meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.event-price {
+  color: #d50032;
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+/* removed custom .price override to keep price styling consistent with .event-price */
+
+/* Loading and error states */
+.loading {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+    font-size: 1.1rem;
+    grid-column: 1 / -1;
+}
+
+.error {
+    text-align: center;
+    padding: 40px;
+    color: crimson;
+    font-size: 1.1rem;
+    grid-column: 1 / -1;
+}
+
+.no-events {
+    text-align: center;
+    padding: 40px;
+    color: #888;
+    font-size: 1.1rem;
+    grid-column: 1 / -1;
+    background: #f9f9f9;
+    border-radius: 10px;
+    border: 2px dashed #ddd;
+}
+
+/* ---------- TABLE ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #ccc;
+}
+th {
+  background: #222;
+  color: #fff;
+}
+img.event-thumb {
+  width: 80px; height: 50px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+/* ---------- FORMS ---------- */
+form input, form select {
+  padding: 8px;
+  margin: 5px;
+  font-size: 14px;
+}
+form button {
+  background: #d50032;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.logout-btn {
+  background: crimson;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Optional: Add media query for responsiveness on smaller screens */
+@media (max-width: 900px) {
+    .events-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+  .event-card img {
+    height: 220px;
+  }
+}
+@media (max-width: 600px) {
+    .events-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .navbar {
+        flex-wrap: wrap;
+    }
+    
+    .search-box, .city-dropdown {
+        margin: 5px 0;
+        width: 100%;
+    }
+}
+@media (max-width: 400px) {
+  .event-card img {
+    height: 160px;
+  }
+}

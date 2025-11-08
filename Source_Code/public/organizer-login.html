@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register | EventEase</title>
+  <link rel="stylesheet" href="assets/public/css/organizer-login.css">
+  <style>
+    
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <div class="logo">
+    <img src="assets/public/images/logo.png" alt="EVENTEASE">
+    <div class="des">
+      <p class="name">EVENTEASE</p>
+      <p class="tagline">Organizer Login Access</p>
+    </div>
+    <button class="back-btn" onclick="window.location.href='/'">Back to Home</button>
+  </div>
+
+  <!-- Login Box -->
+  <div class="login-box">
+    <h2>Organizer Login</h2>
+    <input type="email" id="organizerEmail" placeholder="Organizer Email" required>
+    <input type="password" id="organizerPassword" placeholder="Organizer Password" required>
+    <button onclick="loginOrganizer()">Log in as Organizer</button>
+    <p class="error" id="errorMsg"></p>
+  </div>
+
+  <script src="assets/public/js/organizer-login.js"></script>
+</body>
+</html>

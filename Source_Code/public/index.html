@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>EventEase | Home</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="assets/public/css/index.css">
+</head>
+<body>
+<!-- Menu Overlay -->
+<div class="menu-overlay" id="menuOverlay" onclick="toggleMenu()"></div>
+
+<header>
+  <div style="display:flex;align-items:center;">
+    <img src="assets/public/images/logo.png" alt="Logo">
+    <div style="margin-left:10px;">
+      <h1>EVENTEASE</h1>
+      <p>Your Event Management Hub</p>
+    </div>
+  </div>
+  <div id="userInfo" style="display: none;">
+    <span id="userName" style="margin-right: 10px; color: #000; font-weight: bold;"></span>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+  </div>
+  <div id="authButtons">
+    <button class="logout-btn" onclick="window.location.href='login.html'">SIGN IN</button>
+  </div>
+</header>
+
+<div class="navbar">
+  <button class="menu-icon" onclick="toggleMenu()">☰</button>
+  <input type="text" class="search-box" placeholder="Search events, movies or city" id="searchInput" onkeyup="handleSearch()">
+  <select class="city-dropdown" id="cityFilter" onchange="handleCityFilter()">
+    <option value="">All Cities</option>
+    <option>Hyderabad</option>
+    <option>Bengaluru</option>
+    <option>Mumbai</option>
+    <option>Chennai</option>
+    <option>Delhi</option>
+    <option>Pune</option>
+  </select>
+</div>
+
+<div id="sideMenu" class="side-menu">
+  <button class="close-btn" onclick="toggleMenu()">×</button>
+  <a href="index.html" onclick="toggleMenu()">Home</a>
+  <a href="#" onclick="filterEvents('Standup'); toggleMenu();">Standups</a>
+  <a href="#" onclick="filterEvents('Magic'); toggleMenu();">Magic</a>
+  <a href="#" onclick="filterEvents('Comedy'); toggleMenu();">Comedy</a>
+  <a href="#" onclick="filterEvents('Concert'); toggleMenu();">Concerts</a>
+  <a href="#" onclick="filterEvents('Sports'); toggleMenu();">Sports</a>
+  <a href="my_tickets.html" onclick="toggleMenu()">My Tickets</a>
+    <a id="linkOrganizerLogin" href="organizer-login.html" onclick="toggleMenu()">Organizer Login</a>
+    <a id="linkAdminLogin" href="admin-login.html" onclick="toggleMenu()">Admin Login</a>
+</div>
+
+<main>
+  <section>
+    <h2>Upcoming Events</h2>
+    <div id="eventsContainer" class="events-grid">
+      <div class="loading">Loading events...</div>
+    </div>
+  </section>
+</main>
+
+<script src="assets/public/js/index.js"></script>
+</body>
+</html>

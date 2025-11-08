@@ -1,0 +1,145 @@
+body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #0b0c33;
+      color: #222;
+    }
+
+    /* Header */
+    .logo {
+      display: flex;
+      align-items: center;
+      background: #f5f3f3;
+      padding: 15px 25px;
+    }
+    .logo img {
+      width: 80px;
+      height: 80px;
+      border-radius:49%;
+    }
+    .logo .des {
+      margin-left: 10px;
+    }
+    .logo .name {
+      font-size: 26px;
+      font-weight: bold;
+      color: #111;
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .logo .tagline {
+      font-size: 13px;
+      color: #777;
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .logo button {
+      margin-left: auto;
+      background: #d50032;
+      color: #fff;
+      border: none;
+      padding: 8px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    /* Admin Header */
+    .admin-header {
+      text-align: center;
+      color: white;
+      font-size: 28px;
+      margin-top: 10px;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    /* Container */
+    .admin-container {
+      max-width: 1400px;
+      margin: 40px auto;
+      background: #f2f2f2;
+      padding: 30px;
+      border-radius: 15px;
+    }
+    h2 {
+      border-bottom: 2px solid #d50032;
+      padding-bottom: 5px;
+      margin-top: 30px;
+      color: #111;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    /* Tables */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      margin-top: 15px;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    th, td {
+      padding: 12px;
+      text-align: center;
+      border-bottom: 1px solid #ddd;
+    }
+    th {
+      background: #111;
+      color: #fff;
+    }
+    tr:hover {
+      background: #f7f7f7;
+    }
+    button.action {
+      background: #d50032;
+      color: white;
+      border: none;
+      padding: 5px 10px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 2px;
+    }
+    button.action.approve {
+      background: #28a745;
+    }
+
+    /* Add Event Form */
+    .add-form {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      background: #fff;
+      padding: 15px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+    .add-form input, .add-form select {
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      flex: 1;
+      min-width: 150px;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .add-form button {
+      background: #d50032;
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .status-pending {
+      color: #ff9800;
+      font-weight: bold;
+    }
+    .status-approved {
+      color: #28a745;
+      font-weight: bold;
+    }
+
+    @media (max-width: 768px) {
+      .add-form {
+        flex-direction: column;
+      }
+    }
